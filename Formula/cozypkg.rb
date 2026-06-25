@@ -6,6 +6,9 @@ class Cozypkg < Formula
   license "Apache-2.0"
   head "https://github.com/cozystack/cozystack.git", branch: "main"
 
+  deprecate! date: "2026-06-25", because: "it has been accepted into homebrew-core. " \
+    "Migrate with: brew uninstall cozypkg && brew install cozypkg"
+
   depends_on "go" => :build
 
   def install

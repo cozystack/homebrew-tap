@@ -2,7 +2,7 @@
 
 > **⚠️ Incubating Tap**: This is a community-maintained tap in incubation status. Formulas are provided as-is until they are accepted into the official [homebrew/core](https://github.com/Homebrew/homebrew-core) repository. No official Homebrew support is provided for third-party taps.
 
-[![Formulas](https://img.shields.io/badge/formulas-2-blue)](Formula/)
+[![Formulas](https://img.shields.io/badge/formulas-1-blue)](Formula/)
 [![Status](https://img.shields.io/badge/status-incubating-yellow)](https://docs.brew.sh/Taps)
 
 Official Homebrew tap for Cozystack tools.
@@ -66,25 +66,25 @@ brew uninstall cozyhr && brew install cozyhr
 
 **Repository:** [cozystack/cozyhr](https://github.com/cozystack/cozyhr)
 
-## Available Formulas
-
 ### cozypkg
 
-CLI for managing Cozystack packages (PackageSource and Package CRDs).
+CLI for managing Cozystack packages. Install directly from Homebrew:
 
 ```bash
 brew install cozypkg
 ```
 
-**Features:**
-- Install PackageSource and dependencies interactively
-- List installed packages
-- Delete packages
-- Show dependency graphs
+If you previously installed cozypkg from this tap, migrate to the core version:
 
-**Requirements:** Kubernetes cluster with Cozystack installed
+```bash
+brew uninstall cozypkg && brew install cozypkg
+```
+
+**Formula:** [cozypkg](https://formulae.brew.sh/formula/cozypkg#default)
 
 **Repository:** [cozystack/cozystack](https://github.com/cozystack/cozystack)
+
+## Available Formulas
 
 ### cozyvalues-gen
 
@@ -110,7 +110,6 @@ brew install cozyvalues-gen
 After installation, check available commands:
 
 ```bash
-cozypkg --help
 cozyvalues-gen --help
 ```
 
